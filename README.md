@@ -49,10 +49,13 @@ I'm a **freelance mobile developer** focused on building clean, scalable, and pr
 └── Modular applications
 
 ☁️ Backend & Services
-├── Go / Golang
-├── PostgreSQL
+├── Go / Golang (Fiber, Uber Fx, GORM)
+├── PostgreSQL / PostGIS
+├── MinIO (S3-compatible storage)
+├── Docker
 ├── Firebase
-└── REST APIs
+├── Gemini AI integration
+└── REST APIs (OpenAPI)
 
 🎨 Product
 ├── Figma
@@ -66,7 +69,7 @@ I'm a **freelance mobile developer** focused on building clean, scalable, and pr
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,go,postgres,firebase,git,github,figma&perline=5" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,go,postgres,docker,firebase,git,github,figma&perline=6" />
 
 </p>
 
@@ -74,27 +77,70 @@ I'm a **freelance mobile developer** focused on building clean, scalable, and pr
 
 ## 📌 Featured Projects
 
+### 💸 MonAI
+
+> **AI-Powered Expense Tracker for Indonesia**
+
+An expense tracker built for people who pay with a mix of cash, bank accounts and e-wallets (GoPay, OVO, DANA). Logging a transaction takes seconds: type it, scan a receipt, or write a phrase like `makan siang 35rb pakai gopay` and let the AI draft it.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/03_home.png" width="200" alt="MonAI home" />
+  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/07_quick_add_ai.png" width="200" alt="MonAI AI quick add" />
+  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/06_monthly_report.png" width="200" alt="MonAI monthly report" />
+</p>
+
+| Component          | Technology                                                |
+| ------------------ | --------------------------------------------------------- |
+| 📱 **Android App** | Kotlin, Jetpack Compose, Material 3, Hilt, Room, Retrofit |
+| ⚙️ **Backend API** | Go, Fiber, Uber Fx, GORM, PostgreSQL, MinIO, Gemini       |
+
+**Highlights:**
+* 🤖 **AI quick add** — on-device parser drafts transactions as you type, with Gemini as fallback
+* 🧾 **Receipt scanning** — CameraX + ML Kit OCR, turned into a draft by the backend
+* 👛 **Multi-wallet** — cash, bank & e-wallets, balances derived from transactions
+* 📊 **Budgets & monthly reports** — category breakdowns compared with last month
+* 🔐 **JWT auth & data-driven RBAC**, offline reading via Room cache, CSV export, EN/ID UI
+
+<p align="center">
+  <a href="https://github.com/equinox-jj/MonAI">
+    <img src="https://img.shields.io/badge/💸%20Repository-MonAI-7F52FF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+**Architecture:** Monorepo • REST API (OpenAPI 3.1) • JWT Auth • Object Storage • AI Integration • Offline Cache
+
+---
+
 ### 📍 Pantau
 
 > **Civic Issue Reporting Platform**
 
-A full-stack civic platform designed to help communities report, track, and manage local issues.
-
-| Component          | Technology     | Repository                                         |
-| ------------------ | -------------- | -------------------------------------------------- |
-| 📱 **Mobile App**  | Flutter / Dart | [PantauFE](https://github.com/equinox-jj/PantauFE) |
-| ⚙️ **Backend API** | Go             | [PantauBE](https://github.com/equinox-jj/PantauBE) |
+A full-stack civic platform where residents report local issues with a location and photos, browse nearby reports on a map or feed, and follow each report's status. Resolvers work through a queue of nearby reports and move them from `reported` to `resolved`.
 
 <p align="center">
-  <a href="https://github.com/equinox-jj/PantauFE">
-    <img src="https://img.shields.io/badge/📱%20Flutter-PantauFE-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  </a>
-  <a href="https://github.com/equinox-jj/PantauBE">
-    <img src="https://img.shields.io/badge/⚙️%20Backend-PantauBE-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://raw.githubusercontent.com/equinox-jj/Pantau/main/docs/screenshots/06-map.png" width="200" alt="Pantau nearby map" />
+  <img src="https://raw.githubusercontent.com/equinox-jj/Pantau/main/docs/screenshots/10-create-report.png" width="200" alt="Pantau create report" />
+  <img src="https://raw.githubusercontent.com/equinox-jj/Pantau/main/docs/screenshots/13-report-timeline.png" width="200" alt="Pantau status timeline" />
+</p>
+
+| Component          | Technology                                         |
+| ------------------ | -------------------------------------------------- |
+| 📱 **Mobile App**  | Flutter, Riverpod, flutter_map (OpenStreetMap)     |
+| ⚙️ **Backend API** | Go, Fiber, Uber Fx, GORM, PostgreSQL + PostGIS, MinIO |
+
+**Highlights:**
+* 🗺️ **Geospatial queries** — nearby reports powered by PostGIS
+* 📸 **Photo reports** — uploads stored in MinIO object storage
+* 🔄 **Status workflow** — citizen and resolver roles with a full status timeline
+* 🐳 **Production-ready deploy** — distroless Docker image, Dokploy stack behind Traefik
+
+<p align="center">
+  <a href="https://github.com/equinox-jj/Pantau">
+    <img src="https://img.shields.io/badge/📍%20Repository-Pantau-02569B?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-**Architecture:** Clean Architecture • REST API • Authentication • Database • Mobile-first UI
+**Architecture:** Monorepo • Clean Architecture • REST API • Authentication • Geospatial Database • Mobile-first UI
 
 ---
 

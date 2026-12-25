@@ -84,9 +84,9 @@ I'm a **freelance mobile developer** focused on building clean, scalable, and pr
 An expense tracker built for people who pay with a mix of cash, bank accounts and e-wallets (GoPay, OVO, DANA). Logging a transaction takes seconds: type it, scan a receipt, or write a phrase like `makan siang 35rb pakai gopay` and let the AI draft it.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/03_home.png" width="200" alt="MonAI home" />
-  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/07_quick_add_ai.png" width="200" alt="MonAI AI quick add" />
-  <img src="https://raw.githubusercontent.com/equinox-jj/MonAI/main/android/screenshots/06_monthly_report.png" width="200" alt="MonAI monthly report" />
+  <img src="https://github.com/equinox-jj/MonAI/blob/main/frontend/screenshots/05-home.png" width="200" alt="MonAI home" />
+  <img src="https://github.com/equinox-jj/MonAI/blob/main/frontend/screenshots/08-ai-quick-add.png" width="200" alt="MonAI AI quick add" />
+  <img src="https://github.com/equinox-jj/MonAI/blob/main/frontend/screenshots/19-monthly-report.png" width="200" alt="MonAI monthly report" />
 </p>
 
 | Component          | Technology                                                |

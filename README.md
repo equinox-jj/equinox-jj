@@ -49,7 +49,7 @@ I'm a **freelance mobile developer** focused on building clean, scalable, and pr
 └── Modular applications
 
 ☁️ Backend & Services
-├── Go / Golang (Fiber, Uber Fx, GORM)
+├── Go / Golang (Fiber/Gin, Uber Fx, GORM/Sqlc/pgx)
 ├── PostgreSQL / PostGIS
 ├── MinIO (S3-compatible storage)
 ├── Docker
